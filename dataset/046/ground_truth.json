@@ -1,0 +1,22 @@
+{
+  "caseId": "046",
+  "companyName": "Modaly Sample 046 Co Ltd",
+  "documentTypes": [
+    "business_registration",
+    "national_tax_certificate",
+    "local_tax_certificate",
+    "lease_contract",
+    "financial_statement"
+  ],
+  "fields": {
+    "businessNumber": "146-56-13358",
+    "representative": "Jung Doyun",
+    "address": "Suwon Digital-ro 146",
+    "issueDate": "2026-05-23",
+    "expiryDate": "2026-07-23",
+    "revenue": "1,805,000,000",
+    "debt": "1,377,200,000",
+    "equity": "1,248,400,000",
+    "debtRatio": "110%"
+  }
+}

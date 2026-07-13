@@ -1,0 +1,5 @@
+FINANCIAL STATEMENT
+Revenue: 1,052,500,000
+Debt: 1,024,600,000
+Equity: 1,016,200,000
+Debt ratio: 101%

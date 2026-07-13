@@ -1,0 +1,22 @@
+{
+  "caseId": "040",
+  "companyName": "Modaly Sample 040 Co Ltd",
+  "documentTypes": [
+    "business_registration",
+    "national_tax_certificate",
+    "local_tax_certificate",
+    "lease_contract",
+    "financial_statement"
+  ],
+  "fields": {
+    "businessNumber": "140-50-12920",
+    "representative": "Jung Doyun",
+    "address": "Seoul Digital-ro 140",
+    "issueDate": "2026-05-17",
+    "expiryDate": "2026-07-17",
+    "revenue": "1,700,000,000",
+    "debt": "1,328,000,000",
+    "equity": "1,216,000,000",
+    "debtRatio": "109%"
+  }
+}

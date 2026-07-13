@@ -1,0 +1,22 @@
+{
+  "caseId": "001",
+  "companyName": "Modaly Sample 001 Co Ltd",
+  "documentTypes": [
+    "business_registration",
+    "national_tax_certificate",
+    "local_tax_certificate",
+    "lease_contract",
+    "financial_statement"
+  ],
+  "fields": {
+    "businessNumber": "101-11-10073",
+    "representative": "Lee Seoyeon",
+    "address": "Busan Digital-ro 101",
+    "issueDate": "2026-02-02",
+    "expiryDate": "2026-10-02",
+    "revenue": "1,017,500,000",
+    "debt": "1,008,200,000",
+    "equity": "1,005,400,000",
+    "debtRatio": "100%"
+  }
+}

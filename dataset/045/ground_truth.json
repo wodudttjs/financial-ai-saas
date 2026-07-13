@@ -1,0 +1,22 @@
+{
+  "caseId": "045",
+  "companyName": "Modaly Sample 045 Co Ltd",
+  "documentTypes": [
+    "business_registration",
+    "national_tax_certificate",
+    "local_tax_certificate",
+    "lease_contract",
+    "financial_statement"
+  ],
+  "fields": {
+    "businessNumber": "145-55-13285",
+    "representative": "Choi Hana",
+    "address": "Gwangju Digital-ro 145",
+    "issueDate": "2026-04-22",
+    "expiryDate": "2026-12-22",
+    "revenue": "1,787,500,000",
+    "debt": "1,369,000,000",
+    "equity": "1,243,000,000",
+    "debtRatio": "110%"
+  }
+}

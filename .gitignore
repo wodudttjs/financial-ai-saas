@@ -1,0 +1,36 @@
+# Dependencies and build outputs
+node_modules/
+dist/
+backend/target/
+backend/.mvn/wrapper/apache-maven-*/
+backend/.mvn/wrapper/apache-maven-*.zip
+.npm-cache/
+*.tsbuildinfo
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime storage, uploaded documents, generated reports, and local DBs
+server/storage/
+backend/storage/
+backend/backend/storage/
+backend/data/
+*.mv.db
+*.mv.db.trace.db
+*.db
+
+# Logs and temporary files
+*.log
+*.err.log
+.tmp/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local modernization/tooling scratch data
+.github/modernize/

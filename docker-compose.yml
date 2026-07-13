@@ -1,0 +1,70 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-modaly}
+      POSTGRES_USER: ${POSTGRES_USER:-modaly}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-modaly}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-modaly} -d ${POSTGRES_DB:-modaly}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER:-modaly}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:-modaly}
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+
+  minio:
+    image: minio/minio:latest
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ACCESS_KEY:-modaly}
+      MINIO_ROOT_PASSWORD: ${MINIO_SECRET_KEY:-modaly-secret}
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio-data:/data
+
+  backend:
+    build:
+      context: ./backend
+    env_file:
+      - .env
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/${POSTGRES_DB:-modaly}
+      REDIS_HOST: redis
+      RABBITMQ_HOST: rabbitmq
+      QUEUE_PROVIDER: rabbitmq
+      MINIO_ENDPOINT: http://minio:9000
+      STORAGE_PROVIDER: minio
+    ports:
+      - "8080:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+      rabbitmq:
+        condition: service_started
+      minio:
+        condition: service_started
+
+volumes:
+  postgres-data:
+  minio-data:

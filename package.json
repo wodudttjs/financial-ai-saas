@@ -1,0 +1,43 @@
+{
+  "name": "modaly-credit-review",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "dev:infra": "docker compose up -d postgres redis rabbitmq minio",
+    "dev:api": "cd backend && mvnw.cmd spring-boot:run",
+    "dev:full": "concurrently -k \"npm run dev:api\" \"npm run dev\"",
+    "test:api": "cd backend && mvnw.cmd test",
+    "build": "tsc --noEmit && vite build",
+    "dataset:pdf": "python scripts/generate-dataset-pdfs.py",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.4",
+    "cors": "^2.8.6",
+    "docx": "^9.7.1",
+    "exceljs": "^4.4.0",
+    "express": "^5.2.1",
+    "lucide-react": "^0.468.0",
+    "multer": "^2.2.0",
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^2.4.5",
+    "pdfjs-dist": "^6.1.200",
+    "pdfkit": "^0.19.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "tesseract.js": "^7.0.0",
+    "vite": "^7.1.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "concurrently": "^10.0.3",
+    "typescript": "^5.9.2"
+  }
+}

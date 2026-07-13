@@ -1,0 +1,22 @@
+{
+  "caseId": "036",
+  "companyName": "Modaly Sample 036 Co Ltd",
+  "documentTypes": [
+    "business_registration",
+    "national_tax_certificate",
+    "local_tax_certificate",
+    "lease_contract",
+    "financial_statement"
+  ],
+  "fields": {
+    "businessNumber": "136-46-12628",
+    "representative": "Kim Minjun",
+    "address": "Daejeon Digital-ro 136",
+    "issueDate": "2026-01-13",
+    "expiryDate": "2026-09-13",
+    "revenue": "1,630,000,000",
+    "debt": "1,295,200,000",
+    "equity": "1,194,400,000",
+    "debtRatio": "108%"
+  }
+}

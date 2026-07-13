@@ -1,0 +1,22 @@
+{
+  "caseId": "028",
+  "companyName": "Modaly Sample 028 Co Ltd",
+  "documentTypes": [
+    "business_registration",
+    "national_tax_certificate",
+    "local_tax_certificate",
+    "lease_contract",
+    "financial_statement"
+  ],
+  "fields": {
+    "businessNumber": "128-38-12044",
+    "representative": "Jung Doyun",
+    "address": "Daejeon Digital-ro 128",
+    "issueDate": "2026-05-05",
+    "expiryDate": "2026-07-05",
+    "revenue": "1,490,000,000",
+    "debt": "1,229,600,000",
+    "equity": "1,151,200,000",
+    "debtRatio": "107%"
+  }
+}

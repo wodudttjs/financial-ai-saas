@@ -1,0 +1,22 @@
+{
+  "caseId": "010",
+  "companyName": "Modaly Sample 010 Co Ltd",
+  "documentTypes": [
+    "business_registration",
+    "national_tax_certificate",
+    "local_tax_certificate",
+    "lease_contract",
+    "financial_statement"
+  ],
+  "fields": {
+    "businessNumber": "110-20-10730",
+    "representative": "Jung Doyun",
+    "address": "Incheon Digital-ro 110",
+    "issueDate": "2026-05-11",
+    "expiryDate": "2026-07-11",
+    "revenue": "1,175,000,000",
+    "debt": "1,082,000,000",
+    "equity": "1,054,000,000",
+    "debtRatio": "103%"
+  }
+}

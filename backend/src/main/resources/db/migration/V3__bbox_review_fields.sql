@@ -1,0 +1,3 @@
+ALTER TABLE extracted_fields ADD COLUMN IF NOT EXISTS bbox_source VARCHAR(255) NOT NULL DEFAULT 'none';
+
+ALTER TABLE extracted_fields ADD COLUMN IF NOT EXISTS needs_human_review BOOLEAN NOT NULL DEFAULT TRUE;

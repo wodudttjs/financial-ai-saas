@@ -1,0 +1,14 @@
+modaly:
+  security:
+    auth-required: ${AUTH_REQUIRED:true}
+
+springdoc:
+  api-docs:
+    enabled: ${OPENAPI_ENABLED:false}
+  swagger-ui:
+    enabled: ${SWAGGER_UI_ENABLED:false}
+
+logging:
+  level:
+    org.hibernate.SQL: ${SQL_LOG_LEVEL:WARN}
+    org.hibernate.orm.jdbc.bind: ${SQL_BIND_LOG_LEVEL:WARN}

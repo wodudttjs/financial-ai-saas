@@ -1,0 +1,22 @@
+{
+  "caseId": "050",
+  "companyName": "Modaly Sample 050 Co Ltd",
+  "documentTypes": [
+    "business_registration",
+    "national_tax_certificate",
+    "local_tax_certificate",
+    "lease_contract",
+    "financial_statement"
+  ],
+  "fields": {
+    "businessNumber": "150-60-13650",
+    "representative": "Park Jiho",
+    "address": "Incheon Digital-ro 150",
+    "issueDate": "2026-03-03",
+    "expiryDate": "2026-11-03",
+    "revenue": "1,875,000,000",
+    "debt": "1,410,000,000",
+    "equity": "1,270,000,000",
+    "debtRatio": "111%"
+  }
+}

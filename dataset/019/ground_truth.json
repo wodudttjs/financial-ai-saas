@@ -1,0 +1,22 @@
+{
+  "caseId": "019",
+  "companyName": "Modaly Sample 019 Co Ltd",
+  "documentTypes": [
+    "business_registration",
+    "national_tax_certificate",
+    "local_tax_certificate",
+    "lease_contract",
+    "financial_statement"
+  ],
+  "fields": {
+    "businessNumber": "119-29-11387",
+    "representative": "Lee Seoyeon",
+    "address": "Daegu Digital-ro 119",
+    "issueDate": "2026-02-20",
+    "expiryDate": "2026-10-20",
+    "revenue": "1,332,500,000",
+    "debt": "1,155,800,000",
+    "equity": "1,102,600,000",
+    "debtRatio": "105%"
+  }
+}

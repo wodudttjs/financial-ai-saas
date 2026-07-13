@@ -1,0 +1,48 @@
+debug: false
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:modaly;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH
+    username: sa
+    password:
+  flyway:
+    enabled: false
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  rabbitmq:
+    dynamic: false
+    listener:
+      simple:
+        auto-startup: false
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+modaly:
+  storage:
+    provider: local
+    local-root: target/test-storage
+  queue:
+    provider: inline
+  ai:
+    openai-api-key:
+    upstage-api-key:
+    upstage-ocr-url:
+    ocr-provider: local-tesseract
+  security:
+    jwt-secret: test-secret-test-secret-test-secret-test
+    default-admin-email: admin@test.local
+    default-admin-password: admin-test-password
+    auth-required: false
+    allowed-origins: http://127.0.0.1:5175
+
+logging:
+  level:
+    root: INFO
+    org.hibernate.SQL: WARN
+    org.hibernate.orm.jdbc.bind: WARN
+    org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor: INFO

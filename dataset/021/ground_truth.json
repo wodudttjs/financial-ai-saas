@@ -1,0 +1,22 @@
+{
+  "caseId": "021",
+  "companyName": "Modaly Sample 021 Co Ltd",
+  "documentTypes": [
+    "business_registration",
+    "national_tax_certificate",
+    "local_tax_certificate",
+    "lease_contract",
+    "financial_statement"
+  ],
+  "fields": {
+    "businessNumber": "121-31-11533",
+    "representative": "Choi Hana",
+    "address": "Gwangju Digital-ro 121",
+    "issueDate": "2026-04-22",
+    "expiryDate": "2026-12-22",
+    "revenue": "1,367,500,000",
+    "debt": "1,172,200,000",
+    "equity": "1,113,400,000",
+    "debtRatio": "105%"
+  }
+}
